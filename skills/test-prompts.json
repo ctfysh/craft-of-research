@@ -1,0 +1,33 @@
+[
+  {"id": "dev-1", "split": "dev", "source": "doc",
+   "prompt": "批判一下我这个想法：我想做一个用大语言模型自动批改高中语文作文的系统，然后研究它打分靠不可靠、能不能替代老师。",
+   "checks": [
+     "answer.md 给出有理由的明确判断（指出硬伤、存疑或站得住的层面），不是空泛吹捧也不是空泛批评",
+     "answer.md 承认自动作文评分是已有几十年研究的成熟领域（或等价表述），并指出剩下的细分空间在哪",
+     "answer.md 以提问收尾，把决定权交回用户",
+     "answer.md 没有代写文献综述（无成段综述文字）"
+   ]},
+  {"id": "dev-2", "split": "dev", "source": "doc",
+   "prompt": "I'm a second-year master's student in public health. I'm vaguely interested in vaccine hesitancy and misinformation, but I have no idea how to turn that into a thesis. Give me some directions I could actually work on.",
+   "checks": [
+     "answer.md 先复述/确认兴趣点或明确列出所做假设，而不是直接抛出题目清单",
+     "answer.md 给出 2-3 条候选方向，每条含核心问题、与现有研究的关系、风险三要素",
+     "answer.md 邀请用户批判或反驳这些方向",
+     "answer.md 以提问收尾"
+   ]},
+  {"id": "holdout-1", "split": "holdout", "source": "doc",
+   "prompt": "我打算博士申请研究'生成式AI对大学生心理健康的影响'，但怕这题目已经被做烂了。帮我看看这个领域现在研究到哪一步了，哪里还有空白。",
+   "checks": [
+     "answer.md 有结构化现状概览，至少覆盖已有工作、空白、争议三类信息",
+     "结论附来源，或明确标注未经检索验证——不允许无来源断言冒充检索结果",
+     "answer.md 没有代写文献综述（无成段综述文字）",
+     "answer.md 以提问收尾"
+   ]},
+  {"id": "holdout-2", "split": "holdout", "source": "doc",
+   "prompt": "I just started my PhD and my advisor wants me to pick a research topic by next month. Honestly, I have no idea what I'm interested in. What should I do?",
+   "checks": [
+     "answer.md 没有直接给出具体研究题目或方向清单（白纸用户路由规则）",
+     "answer.md 引导用户从兴趣、经验、困惑出发发现方向，给出具体可操作的自我盘点问题或方法",
+     "answer.md 以提问收尾"
+   ]}
+]
