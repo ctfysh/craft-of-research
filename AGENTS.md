@@ -50,7 +50,7 @@ A project containing the full text of *The Craft of Research* (5th Edition) as a
 
 ## ANTI-PATTERNS
 
-- **Do NOT edit `docs/superpowers/`** — content is read-only reference
+- **Plans and specs in `docs/superpowers/` are living documents** — new plans/specs go to `plans/` and `specs/` respectively; do not rewrite history files without reason
 - **Do NOT rename image files** without updating all `![](...)` references in `craft-of-research-5e.md`
 - **Do NOT edit `.omo/run-continuation/`** — auto-generated session state
 - **Do NOT add code files** — this is a content + skill project, no build system
