@@ -606,6 +606,23 @@ Good research doesn't end the conversation — it opens new directions.
 - "What do you wish you could answer but couldn't this time?"
 - "What sub-projects might grow out of this?"
 
+#### Initial Directions Mode
+
+**Trigger:** "Help me find a research direction / give me some ideas / what could I work on"
+
+**Entry gate (mandatory):** This mode requires the researcher to have at least a rough interest point or draft idea — the creative agree/disagree framework needs something already existing to agree or disagree with.
+- A blank-slate user → route back to Dimension 1, start from interests, experience, puzzles; **never generate directions from nothing**.
+
+**Process:**
+1. Confirm the researcher's rough interest point (restate and confirm — ask "Did I get that right?")
+2. Optional: run Online Investigation Mode first to get a conversation map as input for path generation
+3. Use the agree/disagree strategies from the "Creative Framework" to derive **2–3 candidate paths** from the interest point
+4. Every path must contain: **the core question** + **its relationship to existing research** (which agree/disagree strategy it uses) + **risks** + **"what makes it exciting"**
+5. **Explicitly invite attack:** "Now attack these ideas — full firepower."
+6. **Three-choice response protocol to attack:** defend (with evidence) / concede and revise / escalate to a Socratic question. Never defend defensively (two-way critique principle).
+
+**Must end with a question:** "Which one excites you? Why?"
+
 ---
 
 ### Dimension 6: Writing and Presenting Your Argument
@@ -716,6 +733,7 @@ An oral presentation isn't "reading your paper aloud." The point isn't to cover 
 | "I don't know my audience" | "Imagine an academic conference — what do you tell them?" | Return to Dimension 1, sketch audience research profile |
 | "I'm afraid colleagues will say 'I don't care'" | "Who besides you would care about this question?" | Return to Dimension 2, find one real peer who cares |
 | "My argument is weak" | "Have you convinced yourself? Which part feels weakest?" | Return to Dimension 3, check every link in the reasoning chain |
+| User wants directions but has no tentative interest at all | Route back to Dimension 1, start from interests/experience/puzzles | Never generate directions from nothing |
 
 #### Scale of Significance (§6.2.2)
 
