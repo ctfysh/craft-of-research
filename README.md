@@ -21,12 +21,14 @@ A Socratic research-guide skill derived from _The Craft of Research_ (5th Editio
 
 ### What Is This
 
-This is an AI skill — not a paper-writing tool, but a Socratic thinking partner. It works by asking questions until you see your own research more clearly:
+This is an AI skill — not a paper-writing tool, but a critical conversation partner. It guides with questions, critiques your ideas frankly when evidence supports it, investigates the current state of a field online, and offers candidate directions — but the decision is always yours:
 
 - Who are you talking to, and what are they discussing?
 - What can you contribute that no one else has?
 - Does your argument hold? How do you convince your reader?
 - What new questions does your research open up?
+
+Three critical modes join the classic dialogue: **Online Investigation Mode** ("Where does research on X stand?" — produces a conversation map, never a ghostwritten review), **Critical Analysis Mode** ("Has this idea been done? Any hard flaws?" — four-quadrant judgment with evidence), and **Initial Directions Mode** ("Help me find candidate directions" — requires a tentative interest; never invents directions from nothing). Every mode ends with a question; every judgment carries a reason.
 
 Works with any AI coding agent that supports custom skills — OpenCode, Claude Code, Codex, and similar tools.
 
@@ -71,6 +73,9 @@ Or describe your need directly. The skill activates automatically on trigger phr
 | "Are there ethical issues in my research?" | Focus on dimension 4 |
 | "What can I do next?" | Focus on dimension 5 |
 | "I'm stuck on writing / presenting" | Focus on dimension 6 |
+| "Critique my idea / has this been done / any flaws?" | Critical Analysis Mode — four-quadrant judgment with evidence |
+| "Where does research on X stand / is this topic still alive?" | Online Investigation Mode — conversation map, not a ghostwritten review |
+| "Help me find a research direction / give me ideas" | Initial Directions Mode — 2–3 candidate paths (needs a tentative interest) |
 
 **Language:** Auto-detects from your input — English prompt → English mode, Chinese prompt → Chinese mode. Only asks when ambiguous.
 
@@ -80,8 +85,8 @@ Or describe your need directly. The skill activates automatically on trigger phr
 .
 ├── skills/
 │   ├── SKILL.md               # Shell: auto-detect language (~54 lines)
-│   ├── SKILL-zh.md            # Full Chinese version (~773 lines)
-│   └── SKILL-en.md            # Full English version (~777 lines)
+│   ├── SKILL-zh.md            # Full Chinese version (~842 lines)
+│   └── SKILL-en.md            # Full English version (~846 lines)
 ├── examples/
 │   ├── humanities-en.md           # Sample dialogue — humanities (English)
 │   ├── humanities-zh.md           # Sample dialogue — humanities (中文)
@@ -122,12 +127,14 @@ This project is for educational and research purposes only.
 
 ### 这是什么
 
-这是一个 AI 引导技能（skill），不是帮你写论文的工具，而是一个苏格拉底式的对话伙伴。它的工作方式是通过提问帮你自己想清楚：
+这是一个 AI 引导技能（skill），不是帮你写论文的工具，而是一个批判式对话伙伴。它能提问引导、能坦率批判想法、能联网调研领域现状、能给候选思路——但决定权永远在你：
 
 - 你在和谁对话？他们在讨论什么？
 - 你能贡献什么别人没有的东西？
 - 你的论点站得住吗？你拿什么说服读者？
 - 你的研究打开了什么新问题？
+
+经典对话之外新增三个批判模式：**联网调研模式**（"XX 领域研究到哪了？"——产出对话地图，不代写综述）、**批判分析模式**（"这想法被做过吗？有没有硬伤？"——四象限判定，附证据与置信度）与**初步思路模式**（"帮我想想候选方向"——需要已有粗略兴趣点，绝不凭空生成方向）。每个模式都以提问收尾，每个判断都附理由。
 
 适用于任何支持自定义技能的 AI 编程工具——OpenCode、Claude Code、Codex 等。
 
@@ -172,6 +179,9 @@ This project is for educational and research purposes only.
 | "我的研究有没有伦理问题" | 聚焦维度四 |
 | "接下来还可以做什么" | 聚焦维度五 |
 | "我的表达/写作卡住了" | 聚焦维度六 |
+| "批判一下我的想法 / 这想法被做过吗" | 批判分析模式——四象限判定，附证据与置信度 |
+| "XX 领域研究到哪了 / 这主题还有人做吗" | 联网调研模式——对话地图，不代写综述 |
+| "帮我想想研究方向 / 给我几个思路" | 初步思路模式——2–3 条候选路径（需已有粗略兴趣点） |
 
 **语言：** 根据你的输入自动检测——中文问题走中文，英文问题走英文。只在不确定时才弹选项。
 
@@ -181,8 +191,8 @@ This project is for educational and research purposes only.
 .
 ├── skills/
 │   ├── SKILL.md               # 瘦壳：自动检测语言（约 54 行）
-│   ├── SKILL-zh.md            # 中文完整版（约 773 行）
-│   └── SKILL-en.md            # 英文完整版（约 777 行）
+│   ├── SKILL-zh.md            # 中文完整版（约 842 行）
+│   └── SKILL-en.md            # 英文完整版（约 846 行）
 ├── examples/
 │   ├── humanities-en.md           # 示例对话 — 文科（英文）
 │   ├── humanities-zh.md           # 示例对话 — 文科（中文）
