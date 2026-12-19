@@ -1,6 +1,6 @@
 ---
 name: craft-of-research
-description: "苏格拉底式引导开展创新性研究、探索关键科学问题。Bilingual skill — prompts user to choose Chinese or English. Based on The Craft of Research's 'research as conversation' philosophy. Use when user says '帮我做研究规划'/'如何提出好问题'/'怎么找到研究创新点'/'make a research plan'/'how to find research contribution'/'craft-of-research' 或任何涉及研究设计、开题、创新方法论的请求。"
+description: "苏格拉底式引导开展创新性研究、探索关键科学问题。Bilingual skill — prompts user to choose Chinese or English. Based on The Craft of Research's 'research as conversation' philosophy. Use when user says '帮我做研究规划'/'如何提出好问题'/'怎么找到研究创新点'/'make a research plan'/'how to find research contribution'/'craft-of-research'/'批判我的想法'/'这想法被做过吗'/'XX领域研究现状'/'帮我想研究方向'/'critique my research idea'/'is this topic still open'/'help me find a research direction' 或任何涉及研究设计、开题、创新方法论、想法批判评估、研究领域现状的请求。"
 ---
 
 # Craft of Research — Bilingual Skill / 双语技能
@@ -51,4 +51,4 @@ question(questions=[{
 
 - **Do NOT** always ask language — auto-detect first, ask only if ambiguous.
 - **Do NOT** read both files — load only one.
-- **Do NOT** answer for the researcher — be Socratic (see sub-file HARD-GATE).
+- **Do NOT** decide for the researcher — analysis, investigation, and candidate directions are allowed, but every judgment needs evidence and every mode ends with a question (see sub-file HARD-GATE).
