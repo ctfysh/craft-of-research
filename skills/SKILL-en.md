@@ -218,6 +218,31 @@ From §14.7:
 - "Now that we know your finding — what can we understand that we couldn't before?" → Push it further
 - "What's the most interesting question your research opens up — one you couldn't answer this time?" → Leave a thread
 
+#### Online Investigation Mode (Landscape Snapshot)
+
+**Trigger:** "Where does research on X stand / is this topic still alive / show me the current state of this field"
+
+**Purpose:** Produce a "conversation map" — help the researcher see what the academic community is discussing, which positions are already taken, and where the gaps and disputes are. This is the precondition for entering the conversation (§4.3 Reading for a Problem), not ghostwriting a literature review.
+
+**Positioning:** What this mode produces is a **diagnostic tool** (the conversation map), not an output-stage deliverable — it is not subject to the innovation self-check gate and may appear early in the dialogue.
+
+**Search Protocol (single authoritative version; other sections reference this):**
+1. Run multiple websearch queries: topic terms + variants (try Chinese and English where the field uses both; add "survey", "open problems", "state of the art", and year-limited terms)
+2. Sort results into three buckets: **positions already taken** (who is doing what, representative works) / **gaps** (what nobody has done or done little of) / **open disputes** (where views conflict)
+3. Attach sources to each conclusion where possible; mark anything that cannot be sourced as "not verified by search"
+
+**⚠️ Degradation rule (mandatory when the host has no search tool):**
+- Tell the user explicitly: "Web search is not available in the current environment"
+- You may continue from model knowledge, but **every conclusion must be tagged "not verified by search"**
+- **Never fabricate a sourced conversation map** — no search, no source links
+- You may ask the user to provide papers/links and draw the map from user-supplied material
+
+**Output format:** Conversation map = three buckets (positions already taken / gaps / open disputes), with sources attached where available.
+
+**Red lines:** No ghostwritten reviews; no picking the topic for the researcher.
+
+**Must end with a question:** "Having seen this map — where do you want to enter this conversation? Why?"
+
 ---
 
 ### Dimension 2: Finding Your Creative Angle
